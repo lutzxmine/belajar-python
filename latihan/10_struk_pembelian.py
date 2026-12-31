@@ -1,0 +1,20 @@
+nama_pelanggan = input('Nama pelanggan: ')
+nama_barang1 = input('Nama barang pertama: ')
+harga_barang1 = int(input('Harga barang pertama: '))
+jumlah_barang1 = int(input('Jumlah barang pertama: '))
+nama_barang2 = input('Nama barang kedua: ')
+harga_barang2 = int(input('Harga barang kedua: '))
+jumlah_barang2 = int(input('Jumlah barang kedua: '))
+uang_pembayaran = int(input('Uang pembayaran: '))
+
+total_pembayaran = (harga_barang1 * jumlah_barang1) + (harga_barang2 * jumlah_barang2)
+uang_kembalian = uang_pembayaran - total_pembayaran
+
+print("\n====== STRUK BELANJA ======")
+print(f"Pelanggan   : {nama_pelanggan}\n")
+print(f"{nama_barang1} x{jumlah_barang1} : {harga_barang1 * jumlah_barang1}")
+print(f"{nama_barang2} x{jumlah_barang2}    : {harga_barang2 * jumlah_barang2}\n")
+print(f"Total       : {total_pembayaran}")
+print(f"Bayar       : {uang_pembayaran}")
+print(f"Kembalian   : {uang_kembalian}")
+print("===" * 9)

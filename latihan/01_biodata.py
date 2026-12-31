@@ -1,0 +1,10 @@
+nama = input('Masukkan nama anda: ')
+umur = int(input('Masukkan umur anda: '))
+asal = input('Masukkan asal kota anda: ')
+hobi = input('Masukkan hobi anda: ')
+
+print("=== BIODATA ===")
+print("Nama       :", nama)
+print("Umur       :", umur)
+print("Kota       :", asal)
+print("Hobi       :", hobi)
